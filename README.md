@@ -2,14 +2,6 @@
 
 Microservices-based movie booking backend (SDE-2 level): **API Gateway**, **Search Service** (Trie + Redis), **Seat-Lock Service** (gRPC + Redisson), with optional Booking and Notification services.
 
-## Build
-
-```bash
-mvn clean install -DskipTests
-```
-
-## Prerequisites
-
 - **Java 21**, **Maven 3.8+**
 - **PostgreSQL** – Database name and user: **postgres** (password: set `POSTGRES_PASSWORD` env or default `postgres`). Used by: **payment-service**, **notification-service**, **booking-service** (users, shows, show_seats, bookings), **search-service** (cache-aside: reads `shows` when Redis empty). View in **pgAdmin**.
 - **Redis** – Search uses one instance (6379). Seat-Lock uses **Redlock** with **3 instances** (6379, 6380, 6381).
