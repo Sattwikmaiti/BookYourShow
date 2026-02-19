@@ -1,0 +1,5 @@
+com\moviebooking\notification\consumer\BookingConfirmedConsumer.class
+com\moviebooking\notification\repository\ScheduledNotificationRepository.class
+com\moviebooking\notification\scheduler\ReminderScheduler.class
+com\moviebooking\notification\model\ScheduledNotification.class
+com\moviebooking\notification\NotificationServiceApplication.class

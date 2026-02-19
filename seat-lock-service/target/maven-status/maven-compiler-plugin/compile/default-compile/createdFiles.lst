@@ -1,0 +1,6 @@
+com\moviebooking\seatlock\service\SeatLockServiceImpl.class
+com\moviebooking\seatlock\config\RedissonConfig$RedissonClientsShutdown.class
+com\moviebooking\seatlock\SeatLockServiceApplication.class
+com\moviebooking\seatlock\config\GrpcServerRunner.class
+com\moviebooking\seatlock\config\RedissonConfig.class
+com\moviebooking\seatlock\config\RedLockProvider.class

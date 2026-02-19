@@ -1,0 +1,48 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "com.moviebooking.grpc.seatlock";
+option java_outer_classname = "SeatLockProto";
+
+package seatlock;
+
+service SeatLockService {
+  rpc LockSeats(LockSeatsRequest) returns (LockSeatsResponse);
+  rpc UnlockSeats(UnlockSeatsRequest) returns (UnlockSeatsResponse);
+  rpc ConfirmSeats(ConfirmSeatsRequest) returns (ConfirmSeatsResponse);
+}
+
+message LockSeatsRequest {
+  string show_id = 1;
+  repeated string seat_ids = 2;
+  string user_id = 3;
+  int32 ttl_seconds = 4;
+}
+
+message LockSeatsResponse {
+  bool success = 1;
+  string lock_id = 2;
+  string message = 3;
+}
+
+message UnlockSeatsRequest {
+  string show_id = 1;
+  repeated string seat_ids = 2;
+  string user_id = 3;
+}
+
+message UnlockSeatsResponse {
+  bool success = 1;
+  string message = 2;
+}
+
+message ConfirmSeatsRequest {
+  string show_id = 1;
+  repeated string seat_ids = 2;
+  string user_id = 3;
+}
+
+message ConfirmSeatsResponse {
+  bool success = 1;
+  string message = 2;
+}

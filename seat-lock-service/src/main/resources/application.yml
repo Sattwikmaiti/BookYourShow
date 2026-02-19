@@ -1,0 +1,16 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: seat-lock-service
+
+grpc:
+  server:
+    port: 9090
+
+# Redlock: comma-separated Redis addresses. Lock is acquired when majority (e.g. 2 of 3) grant it.
+redisson:
+  addresses: redis://localhost:6379,redis://localhost:6380,redis://localhost:6381
+  lock:
+    default-ttl: 900

@@ -1,0 +1,6 @@
+server:
+  port: 8090
+
+booking:
+  service:
+    url: http://localhost:8082
