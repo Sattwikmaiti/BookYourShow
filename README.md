@@ -1,6 +1,6 @@
 # Movie Booking Backend
 
- **API Gateway**, **Seat-Lock Service** (gRPC + Redisson), with **Concurrent Booking and Notification services (kafka)** and  **Search Service** (Trie + Redis),
+ **Seat-Lock Service** (gRPC + Redisson), with **Concurrent Booking and Notification services (kafka)** and  **Search Service** (Trie + Redis) and  API Gateway,
 
 - **Java 21**, **Maven 3.8+**
 - **PostgreSQL** – Database name and user: **postgres** (password: set `POSTGRES_PASSWORD` env or default `postgres`). Used by: **payment-service**, **notification-service**, **booking-service** (users, shows, show_seats, bookings), **search-service** (cache-aside: reads `shows` when Redis empty). View in **pgAdmin**.
